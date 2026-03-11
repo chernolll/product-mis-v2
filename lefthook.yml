@@ -1,0 +1,10 @@
+pre-commit:
+  parallel: true
+  commands:
+    biome:
+      run: biome check --write --no-errors-on-unmatched --staged
+
+commit-msg:
+  commands:
+    commitlint:
+      run: pnpm commitlint --edit {1}
